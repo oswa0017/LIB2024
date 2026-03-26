@@ -1,0 +1,25 @@
+/* Ross Oswald's CSS File */
+@font-face{font-family: 'OpenDyslexic-Regular';
+
+src: url(OpenDyslexic-Regular.otf);
+
+font-weight: normal;
+font-style: normal;}
+/* #2791D8 - middle blue #2739D8 - dark blue #27D8C6 - aqua */
+
+
+/* solid color background code */
+/* body { font-family:'OpenDyslexic-Regular', verdana, arial, sans-serif;
+	font-size: 12px;
+	line-height: 1.5;
+	margin: 0;
+	padding: 0;
+	background: #27D8C6; } /*
+
+/* background image code */
+body { font-family:'OpenDyslexic-Regular', verdana, arial, sans-serif;
+	font-size: 12px;
+	line-height: 1.5;
+	margin: 0;
+	padding: 0;
+	background: white url(images/gradient.png); } 

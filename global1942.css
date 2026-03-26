@@ -1,0 +1,138 @@
+/* Ross Oswald's CSS File */
+/* ORDER OF SHEETS COUNTS - MOVE THINGS AROUND IF SOMETHING LOOKS WRONG */
+/* This license can also be found at this permalink: https://www.fontsquirrel.com/license/1942-report */
+@font-face{font-family: '1942-webfont';
+
+src: url(1942-webfont.woff);
+
+font-weight: normal;
+font-style: normal;}
+/* #2791D8 - middle blue #2739D8 - dark blue #27D8C6 - aqua */
+
+
+/* solid color background code - HIDDEN */
+/* body { font-family:'1942-webfont', verdana, arial, sans-serif;
+	font-size: 16px;
+	line-height: 1.5;
+	margin: 0;
+	padding: 0;
+	background: #27D8C6; } /*
+
+/* background image code - CURRENTLY IN USE */
+body { font-family:'1942-webfont', verdana, arial, sans-serif;
+	font-size: 16px;
+	line-height: 1.5;
+	margin: 0;
+	padding: 0;
+	background: white url(images/spacebg.jpg); } 
+
+h1, h2, h3 {font-family: garamond, arial, sans-serif;
+		font-weight: normal; }
+
+h1 { font-size: 170%; }
+h2 { font-size: 150%; }
+h3 { font-size: 130%; }
+
+p, h1, h2, h3, ol, ul {margin-top: 0;
+			margin-bottom: 1px; }
+
+ol { padding-left: 0;
+	margin-left: 20px; }
+
+img { padding: 1px;
+	border: 2px dashed gray;
+	background-color: white; } /* < I like this because it makes it look like a stamp border if you don't look too close, play with this more for actual website */
+
+a {color: #9430CF;
+	font-weight: bold;
+	text-decoration: underline;
+	border-bottom: 1px solid #6BCF30;
+	padding-bottom: 1px; }
+
+/* these colours are about to be so ugly it's unreal */
+
+a:visited {color: #EA7F15; }
+
+a:hover, a:focus, a:active { background-color: #ffffff;
+				color: #1580EA;
+				border-bottom-color: #A0B748; }
+
+/* change width as needed, this is an example */
+div#wrapper { width: 728px;
+		margin-left: auto;
+		margin-right: auto;
+		margin-top: 10px;
+		margin-bottom: 10px;
+		background-color: #FDF4C7;
+		background-repeat: repeat-y;
+		background-position: left top;
+		background-attachment: scroll;
+		border: 2px solid black; } 
+
+/* change width / height to fit image */
+header {height: 90px;
+	margin-bottom: 20px;
+	width: 728px; }
+
+header, h1, header p { text-indent: -999999999px; }
+
+body.home header { background: white url(images/bannerhome.png) no-repeat; }
+
+body.about header { background: white url(images/ameowt.png) no-repeat; }
+
+body.contact header { background: white url(images/contactbanner.png) no-repeat; }
+
+body.services header { background: white url(images/servicebanner.png) no-repeat; }
+
+article { float: left;
+	width: 500px;
+	padding-left: 10px; }
+
+nav { float: right;
+	width: 200px;
+	padding-right: 5px; }
+
+footer { clear: both;
+	padding: 10px;
+	font-size: 75%;
+	height: 1%;
+	background-color: #0000ff;
+	color: #ffffff;
+	border-top: 2px dotted #464646; }
+
+footer p { margin-bottom: 0; }
+
+footer a:link { color: yellow; }
+
+footer a:hover, footer a:focus, footer a:active {background-color: transparent;
+						border: none; }
+
+nav ul { list-style-type: none;
+	border: 1px solid #aabadd;
+	padding-left: 5px;
+	border-bottom: none;
+	display: block;
+	line-height: 2;
+	height: 1%; }
+
+nav a { display: block;
+	background: #fbadf5;
+	padding-left: 1px;
+	line-height: 2;
+	border-bottom-color: #aabadd;
+	height: 1%; }
+
+nav a:hover { background-color: white; }
+
+nav li { display: inline; }
+
+table { border: 1px solid black; }
+
+caption { display: none; }
+
+thead { color: white;
+	background-color: #cccccc;
+	text-align: left; }
+
+tbody { font-family: Georgia, serif;
+	font-size: 90%; }
